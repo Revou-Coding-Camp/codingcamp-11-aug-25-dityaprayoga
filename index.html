@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aditya Prayoga Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-900 bg-gray-50">
+
+  <!-- HEADER -->
+  <header class="flex items-center justify-between bg-blue-900 shadow-md px-4 py-3 md:px-8 text-white fixed w-full top-0 z-50">
+    <div class="flex items-center space-x-3">
+      <a href="#home" class="flex-shrink-0">
+        <img src="img/pp adit.jpg" alt="Aditya Prayoga" class="h-10 w-10 rounded-full border-2 border-white object-cover">
+      </a>
+      <span class="text-lg font-semibold">Aditya Prayoga</span>
+    </div>
+    <button class="md:hidden text-2xl" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav-links" class="hidden md:flex space-x-6 text-sm font-medium">
+      <a href="#home" class="hover:text-blue-300">Home</a>
+      <a href="#about" class="hover:text-blue-300">About Me</a>
+      <a href="#skills" class="hover:text-blue-300">Skills</a>
+      <a href="#portfolio" class="hover:text-blue-300">Projects</a>
+      <a href="#contact" class="hover:text-blue-300">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="bg-blue-50 py-20 px-4 md:px-8 text-center pt-28">
+    <div class="max-w-5xl mx-auto">
+      <h1 class="text-3xl md:text-5xl font-bold text-blue-900">
+        Hi, Saya <span class="text-blue-600">Aditya Prayoga</span>
+      </h1>
+      <p class="text-gray-700 mt-3 text-base md:text-lg">
+        Seorang <strong>Network Engineer</strong> yang berpengalaman dalam desain, konfigurasi, dan optimasi jaringan.
+      </p>
+      <div class="mt-6">
+        <img src="img/network-banner.jpg" alt="Network Engineer" class="w-full h-64 md:h-96 object-cover rounded-lg shadow-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-16 px-4 md:px-8 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-blue-900 mb-6">About Me</h2>
+      <p class="text-gray-700 leading-relaxed">
+        Saya adalah seorang Network Engineer yang memiliki passion dalam membangun, mengelola, dan mengamankan jaringan komputer.
+        Memiliki pengalaman menangani infrastruktur jaringan untuk berbagai kebutuhan, mulai dari bisnis kecil hingga enterprise.
+        Fokus saya adalah memastikan koneksi yang stabil, aman, dan efisien bagi setiap klien.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-16 px-4 md:px-8 bg-blue-50">
+    <h2 class="text-3xl font-bold text-center mb-10 text-blue-900">Skills</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="flex flex-col items-center bg-white rounded-lg shadow p-6 hover:shadow-lg transition">
+        <h3 class="mt-4 text-lg font-semibold text-blue-900">Network Design</h3>
+        <p class="text-center text-gray-700 text-sm mt-2">
+          Perencanaan topologi jaringan LAN/WAN yang efisien dan scalable.
+        </p>
+      </div>
+      <div class="flex flex-col items-center bg-white rounded-lg shadow p-6 hover:shadow-lg transition">
+        <h3 class="mt-4 text-lg font-semibold text-blue-900">Mikrotik Configuration</h3>
+        <p class="text-center text-gray-700 text-sm mt-2">
+          Konfigurasi routing, VLAN, firewall, dan manajemen bandwidth.
+        </p>
+      </div>
+      <div class="flex flex-col items-center bg-white rounded-lg shadow p-6 hover:shadow-lg transition">
+        <h3 class="mt-4 text-lg font-semibold text-blue-900">Network Security</h3>
+        <p class="text-center text-gray-700 text-sm mt-2">
+          Implementasi keamanan jaringan, VPN, dan monitoring traffic.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="py-16 px-4 md:px-8 bg-white">
+    <h2 class="text-3xl font-bold text-center mb-10 text-blue-900">Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="img/Office.jpg" alt="Project 1" class="w-full h-40 object-cover">
+        <div class="p-4">
+          <h3 class="text-blue-900 font-semibold">Optimasi Jaringan Kantor</h3>
+          <p class="text-gray-700 text-sm mt-2">Meningkatkan performa jaringan kantor dengan load balancing dan QoS.</p>
+        </div>
+      </div>
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="img/School.jpg" alt="Project 2" class="w-full h-40 object-cover">
+        <div class="p-4">
+          <h3 class="text-blue-900 font-semibold">Implementasi VLAN Sekolah</h3>
+          <p class="text-gray-700 text-sm mt-2">Segmentasi jaringan untuk manajemen bandwidth dan keamanan.</p>
+        </div>
+      </div>
+      <div class="bg-blue-50 rounded-lg shadow hover:shadow-lg transition overflow-hidden">
+        <img src="img/Cafe.jpg" alt="Project 3" class="w-full h-40 object-cover">
+        <div class="p-4">
+          <h3 class="text-blue-900 font-semibold">Setup Hotspot Café</h3>
+          <p class="text-gray-700 text-sm mt-2">Pemasangan dan konfigurasi hotspot dengan sistem voucher.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16 px-4 md:px-8 bg-blue-50">
+    <h2 class="text-2xl font-bold text-center mb-8 text-blue-900">Contact Me</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <form id="message-form" class="space-y-4" novalidate>
+        <div>
+          <label class="block font-medium text-blue-900">Nama</label>
+          <input type="text" name="nama" placeholder="Nama Anda" required minlength="2"
+            class="w-full border border-blue-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+        </div>
+        <div>
+          <label class="block font-medium text-blue-900">Email</label>
+          <input type="email" name="email" placeholder="Email" required
+            class="w-full border border-blue-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+        </div>
+        <div>
+          <label class="block font-medium text-blue-900">Pesan</label>
+          <textarea name="pesan" rows="4" placeholder="Tulis pesan Anda..." required minlength="5"
+            class="w-full border border-blue-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-blue-900 text-white px-4 py-2 rounded hover:bg-blue-800">Kirim</button>
+      </form>
+      <aside class="space-y-4">
+        <div class="bg-white p-4 rounded shadow">
+          <strong class="text-blue-900">Current time:</strong>
+          <p id="current-time">—</p>
+        </div>
+        <div class="bg-white p-4 rounded shadow">
+          <div id="submitted-preview" class="space-y-1 text-blue-900">
+            <p>Nama : —</p>
+            <p>Email : —</p>
+            <p>Pesan : —</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-blue-900 text-blue-100 py-4 text-center">
+    <p>© 2025 Aditya Prayoga - Network Engineer</p>
+  </footer>
+
+  <script>
+    document.getElementById("message-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.querySelector("#submitted-preview p:nth-child(1)").textContent = "Nama : " + this.nama.value;
+      document.querySelector("#submitted-preview p:nth-child(2)").textContent = "Email : " + this.email.value;
+      document.querySelector("#submitted-preview p:nth-child(3)").textContent = "Pesan : " + this.pesan.value;
+    });
+
+    function updateTime() {
+      document.getElementById("current-time").textContent = new Date().toLocaleString();
+    }
+    setInterval(updateTime, 1000);
+    updateTime();
+  </script>
+</body>
+</html>
